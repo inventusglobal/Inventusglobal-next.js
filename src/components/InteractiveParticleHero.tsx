@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import copy from "@/inventus.json";
 import Link from "next/link";
 import {
   Phone,
@@ -602,18 +603,18 @@ export default function InteractiveParticleHero() {
         {/* Hero Editorial Narrative & Actions */}
         <div className="hero-particle-content">
           <h1 className="hero-particle-title">
-            <span className="hero-particle-title-primary">Ignite Your Growth.</span>
-            <span className="hero-particle-title-accent">Accelerate Your Sales.</span>
+            <span className="hero-particle-title-primary">{copy.headline}</span>
+            <span className="hero-particle-title-accent">{copy.accent}</span>
           </h1>
 
           <p className="hero-particle-subtitle">
-            Inventus Global is a performance-driven digital marketing agency in Navi Mumbai—helping brands across Mumbai, India, and global markets scale with Google Ads, SEO, and Next.js.
+            {copy.description}
           </p>
 
           {/* Action CTA Buttons */}
           <div className="hero-particle-actions">
             <Link href="/contact" className="hero-btn-proposal">
-              <span>Get a free proposal</span>
+              <span>{copy.proposal}</span>
               <ArrowRight size={16} />
             </Link>
 

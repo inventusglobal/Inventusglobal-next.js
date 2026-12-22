@@ -1,4 +1,5 @@
 import React from "react";
+import copy from "@/inventus.json";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -221,7 +222,7 @@ export default function BottomConversionCta({
               {/* Action Zone */}
               <div className={styles.stubActions}>
                 <Link href="/contact" className={styles.primaryBtn} id="claim-ticket-pass-btn">
-                  <span>Claim Now</span>
+                  <span>{copy.claim}</span>
                   <ArrowRight size={15} />
                 </Link>
 
@@ -244,7 +245,7 @@ export default function BottomConversionCta({
                   title="Chat on WhatsApp"
                 >
                   <MessageSquare size={14} />
-                  <span>WhatsApp Desk</span>
+                  <span>{copy.whatsapp}</span>
                 </a>
               </div>
 
